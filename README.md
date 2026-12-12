@@ -4,7 +4,7 @@ Replication data and code for *Bounding the role of maturity shortening in debt 
 
 ## Download and verify
 
-From the [Releases](https://github.com/hiiiy-pm/debt-maturity-replication/releases) section, download **FRL_Replication_20261213.zip** under **Assets**. The automatically generated source-code archives contain only the repository files. The replication archive contains the data, Python scripts, drawing sources and a result-by-result guide.
+Download [FRL_Replication_20261213.zip](https://github.com/hiiiy-pm/debt-maturity-replication/releases/download/v1.0.0/FRL_Replication_20261213.zip) from [release v1.0.0](https://github.com/hiiiy-pm/debt-maturity-replication/releases/tag/v1.0.0). The automatically generated source-code archives contain only the repository files. The replication archive contains the data, Python scripts, drawing sources and a result-by-result guide.
 
 The SHA-256 digest of the replication archive is
 
